@@ -57,12 +57,17 @@
  "Falli007/Falli007": {
   "add": 1045,
   "del": 110,
-  "pushed": "2026-11-28T04:21:43Z"
+  "pushed": "2026-11-29T04:22:45Z"
  },
  "Falli007/Forecasting-TimeSeries-Univariates": {
   "add": 16238,
   "del": 4003,
   "pushed": "2025-05-06T01:18:54Z"
+ },
+ "Falli007/FraudFormer": {
+  "add": 0,
+  "del": 0,
+  "pushed": "2026-11-29T15:01:34Z"
  },
  "Falli007/GenAI-Insurance": {
   "add": 783,
