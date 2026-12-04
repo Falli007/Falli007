@@ -57,7 +57,7 @@
  "Falli007/Falli007": {
   "add": 1045,
   "del": 110,
-  "pushed": "2026-12-02T04:29:35Z"
+  "pushed": "2026-12-03T04:28:51Z"
  },
  "Falli007/Forecasting-TimeSeries-Univariates": {
   "add": 16238,
@@ -118,6 +118,11 @@
   "add": 2760,
   "del": 0,
   "pushed": "2025-06-11T22:05:54Z"
+ },
+ "Falli007/NLP-and-LLM-Fraud-Investigation-Intelligence": {
+  "add": 0,
+  "del": 0,
+  "pushed": "2026-12-03T23:21:28Z"
  },
  "Falli007/NaturalLanguageProcessing": {
   "add": 5648,
